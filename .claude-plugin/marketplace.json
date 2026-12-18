@@ -1,0 +1,17 @@
+{
+  "name": "peapod",
+  "owner": {
+    "name": "Su Lab, Scripps Research"
+  },
+  "metadata": {
+    "description": "PEApod: Podcast Episodes by AI. Personalized research podcasts, made on your own accounts."
+  },
+  "plugins": [
+    {
+      "name": "peapod",
+      "source": "./",
+      "description": "Your own AI-curated research podcast, made on your own accounts.",
+      "version": "0.1.0"
+    }
+  ]
+}
