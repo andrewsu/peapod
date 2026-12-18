@@ -8,5 +8,14 @@
   },
   "homepage": "https://github.com/andrewsu/peapod",
   "repository": "https://github.com/andrewsu/peapod",
-  "keywords": ["podcast", "literature", "research", "text-to-speech", "biorxiv", "arxiv", "pubmed"]
+  "license": "MIT",
+  "keywords": [
+    "podcast",
+    "literature",
+    "research",
+    "text-to-speech",
+    "biorxiv",
+    "arxiv",
+    "pubmed"
+  ]
 }

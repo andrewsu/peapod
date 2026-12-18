@@ -111,3 +111,7 @@ multi-show staggering and session-limit catch-up, the audit email, and git
 commits of feeds. Kept: the editorial rules (full text as an eligibility
 gate, writing for the ear, strict recency, no repeats), the preprint
 fetcher, and the TTS chunking, truncation checks and loudness normalization.
+
+## License
+
+MIT; see [LICENSE](LICENSE).
