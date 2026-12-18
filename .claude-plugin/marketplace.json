@@ -11,7 +11,7 @@
       "name": "peapod",
       "source": "./",
       "description": "Your own AI-curated research podcast, made on your own accounts.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ]
 }

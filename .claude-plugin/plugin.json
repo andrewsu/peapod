@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "peapod",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "PEApod (Podcast Episodes by AI): your own AI-curated research podcast. Claude finds and reads new papers for your interests, writes an audio script, voices it and publishes a private podcast feed on your own accounts.",
   "author": {
     "name": "Su Lab, Scripps Research"
@@ -9,6 +9,7 @@
   "homepage": "https://github.com/andrewsu/peapod",
   "repository": "https://github.com/andrewsu/peapod",
   "license": "MIT",
+  "icon": "./assets/icon.png",
   "keywords": [
     "podcast",
     "literature",
